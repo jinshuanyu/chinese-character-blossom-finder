@@ -171,6 +171,28 @@
         color: #000 !important;
       }
       
+      .petal-char-container.shape-only {
+        border: 1px dashed #000 !important;
+      }
+
+      #petal-legend {
+        position: absolute !important;
+        bottom: 2.6cm;
+        left: 0;
+        width: 100%;
+        z-index: 20;
+        color: #000 !important;
+        font-size: 12pt !important;
+      }
+      #petal-legend.hidden { display: none !important; }
+      #petal-legend .legend-dot {
+        background-color: white !important;
+        border: 1px solid #000 !important;
+      }
+      #petal-legend .legend-dot.shape-only {
+        border-style: dashed !important;
+      }
+
       .petal-char-container .zhuyin-col, 
       .center-char-container .zhuyin-col {
         color: #000 !important;
@@ -258,6 +280,11 @@
       <main class="bg-white rounded-lg shadow-lg p-6 min-h-[320px] flex items-center justify-center">
         <div id="petal-container" class="relative w-full flex justify-center items-center"></div>
       </main>
+
+      <div id="petal-legend" class="hidden mt-4 flex flex-wrap justify-center gap-x-6 gap-y-2 text-base text-gray-700">
+        <span class="flex items-center gap-2"><span class="legend-dot inline-block w-5 h-5 rounded-full bg-pink-200 border-2 border-pink-300"></span>讀音像</span>
+        <span class="flex items-center gap-2"><span class="legend-dot shape-only inline-block w-5 h-5 rounded-full bg-violet-100 border-2 border-dashed border-violet-400"></span>字形像（讀音不同）</span>
+      </div>
     </div>
 
 <footer class="text-center mt-8 text-[15px] text-gray-500 space-y-4">
@@ -516,7 +543,11 @@ document.addEventListener('DOMContentLoaded', () => {
         {char:"被",zhuyin:"ㄅㄟˋ", radical:"衣"}
       ]}
     ],
-    "ㄇ":[
+    "ㄇ":[{component:{char:"母",zhuyin:"ㄇㄨˇ", radical:"毋"},characters:[
+        {char:"拇",zhuyin:"ㄇㄨˇ", radical:"手"},
+        {char:"姆",zhuyin:"ㄇㄨˇ", radical:"女"}
+      ]},
+    
       {
       component: { char: "眉", zhuyin: "ㄇㄟˊ", radical: "目" },
       characters: [
@@ -689,7 +720,11 @@ document.addEventListener('DOMContentLoaded', () => {
 }
       
     ],
-    "ㄈ":[
+    "ㄈ":[{component:{char:"父",zhuyin:"ㄈㄨˋ", radical:"父"},characters:[
+        {char:"斧",zhuyin:"ㄈㄨˇ", radical:"斤"},
+        {char:"釜",zhuyin:"ㄈㄨˇ", radical:"金"}
+      ]},
+    
       {
   component: { char: "非", zhuyin: "ㄈㄟ", radical: "非" },
   characters: [
@@ -844,7 +879,12 @@ document.addEventListener('DOMContentLoaded', () => {
         {char:"旁",zhuyin:"ㄆㄤˊ", radical:"方"}
       ]}
     ],
-    "ㄉ":[
+    "ㄉ":[{component:{char:"刀",zhuyin:"ㄉㄠ", radical:"刀"},characters:[
+        {char:"叨",zhuyin:"ㄉㄠ", radical:"口"},
+        {char:"到",zhuyin:"ㄉㄠˋ", radical:"刀"},
+        {char:"召",zhuyin:"ㄓㄠˋ", radical:"口"}
+      ]},
+    
       {
       component: { char: "單", zhuyin: "ㄉㄢ", radical: "口" },
       characters: [
@@ -979,7 +1019,12 @@ document.addEventListener('DOMContentLoaded', () => {
 }
 
     ],
-    "ㄊ":[
+    "ㄊ":[{component:{char:"田",zhuyin:"ㄊㄧㄢˊ", radical:"田"},characters:[
+        {char:"佃",zhuyin:"ㄉㄧㄢˋ", radical:"人"},
+        {char:"甸",zhuyin:"ㄉㄧㄢˋ", radical:"田"},
+        {char:"鈿",zhuyin:"ㄉㄧㄢˋ", radical:"金"}
+      ]},
+    
       {component:{char:"同",zhuyin:"ㄊㄨㄥˊ", radical:"口"},characters:[
         {char:"銅",zhuyin:"ㄊㄨㄥˊ", radical:"金"},
         {char:"筒",zhuyin:"ㄊㄨㄥˇ", radical:"竹"},
@@ -1808,7 +1853,14 @@ document.addEventListener('DOMContentLoaded', () => {
 }
 
     ],
-    "ㄑ":[{
+    "ㄑ":[{component:{char:"欠",zhuyin:"ㄑㄧㄢˋ", radical:"欠"},characters:[
+        {char:"芡",zhuyin:"ㄑㄧㄢˋ", radical:"艸"},
+        {char:"嵌",zhuyin:"ㄑㄧㄢ", radical:"山"},
+        {char:"砍",zhuyin:"ㄎㄢˇ", radical:"石"},
+        {char:"坎",zhuyin:"ㄎㄢˇ", radical:"土"},
+        {char:"崁",zhuyin:"ㄎㄢˋ", radical:"山"}
+      ]},
+    {
   component: { char: "睘", zhuyin: "ㄑㄩㄥˊ", radical: "目" },
   characters: [
     { char: "還", zhuyin: "ㄏㄞˊ", radical: "辵" },
@@ -1919,7 +1971,11 @@ document.addEventListener('DOMContentLoaded', () => {
         {char:"猜",zhuyin:"ㄘㄞ", radical:"犬"}
       ]}
     ],
-    "ㄒ":[{
+    "ㄒ":[{component:{char:"夕",zhuyin:"ㄒㄧ", radical:"夕"},characters:[
+        {char:"汐",zhuyin:"ㄒㄧ", radical:"水"},
+        {char:"矽",zhuyin:"ㄒㄧˋ", radical:"石"}
+      ]},
+    {
       component: { char: "咸", zhuyin: "ㄒㄧㄢˊ", radical: "口" },
       characters: [
         { char: "喊", zhuyin: "ㄏㄢˇ", radical: "口" },
@@ -2517,7 +2573,13 @@ characters: [{ char: "啜", zhuyin: "ㄔㄨㄛˋ", radical: "口" },
 }
 
     ],
-    "ㄗ":[
+    "ㄗ":[{component:{char:"子",zhuyin:"ㄗˇ", radical:"子"},characters:[
+        {char:"字",zhuyin:"ㄗˋ", radical:"子"},
+        {char:"仔",zhuyin:"ㄗˇ", radical:"人"},
+        {char:"籽",zhuyin:"ㄗˇ", radical:"米"},
+        {char:"孜",zhuyin:"ㄗ", radical:"子"}
+      ]},
+    
       {component:{char:"卒",zhuyin:"ㄗㄨˊ", radical:"十"},characters:[
         {char:"碎",zhuyin:"ㄙㄨㄟˋ", radical:"石"},
         {char:"醉",zhuyin:"ㄗㄨㄟˋ", radical:"酉"},
@@ -3186,6 +3248,21 @@ characters:[
   };
 
   /* =========================
+     ①-b 讀音是否相近：聲母或韻母相同（不看聲調）
+     ========================= */
+  const ZY_INITIALS = "ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐㄑㄒㄓㄔㄕㄖㄗㄘㄙ";
+  function splitZhuyin(zy){
+    const z = (zy || "").replace(/[ˊˇˋ˙\s]/g, "");
+    const ini = ZY_INITIALS.includes(z[0]) ? z[0] : "";
+    return { ini, fin: z.slice(ini.length) };
+  }
+  function isSoundLike(compZy, charZy){
+    const a = splitZhuyin(compZy), b = splitZhuyin(charZy);
+    if(!a.ini && !a.fin) return true;            // 沒有注音資料時不標示
+    return (a.ini !== "" && a.ini === b.ini) || a.fin === b.fin;
+  }
+
+  /* =========================
      ② 部首正字化（偏旁→正字）
      ========================= */
   const RAD_NORMALIZE = new Map(Object.entries({
@@ -3337,6 +3414,8 @@ function getRadicalZhuyin(rad){
 
       btn.addEventListener('click', () => {
         const target = (r.type === 'character') ? r.parent : r.char;
+        // 從外部連結（?char=）進來、字屬於好幾朵花時：按返回再點別朵，也要標出那個字
+        if(urlChar && r.type === 'character' && r.char === urlChar) highlightChar = urlChar;
         const item = findComponentItemByChar(target);
         if(item) handleComponentClick(item);
       });
@@ -3377,6 +3456,8 @@ function getRadicalZhuyin(rad){
 
   let selectedZhuyinBtn = null;
   let currentItem = null;
+  let highlightChar = "";   // 從外部連結（?char=）進來時要標出的字
+  let urlChar = "";         // ?char= 的字屬於好幾朵花時記下來，返回後再點別朵也能標出
 
   if(zhuyinList){
     zhuyinSymbols.forEach(symbol => {
@@ -3446,6 +3527,7 @@ function getRadicalZhuyin(rad){
   }
 
   backButton?.addEventListener('click', () => {
+    highlightChar = "";
     resultsPage?.classList.add('page-hidden');
     selectionPage?.classList.remove('page-hidden');
   });
@@ -3556,15 +3638,19 @@ const isMobile = W < 500 && !isNarrow;
     }).join('');
   }
 
-  function createPetalElement(charObj, size){
+  function createPetalElement(charObj, size, soundLike = true){
     const link = document.createElement('a');
     link.href = `https://dict.concised.moe.edu.tw/search.jsp?word=${encodeURIComponent(charObj.char)}`;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
 
     const wrap = document.createElement('div');
+    const colorCls = soundLike
+      ? 'bg-pink-200 border-2 border-pink-300 hover:bg-pink-300'
+      : 'bg-violet-100 border-2 border-dashed border-violet-400 hover:bg-violet-200 shape-only';
     wrap.className =
-      `absolute flex items-center justify-center bg-pink-200 border-2 border-pink-300 rounded-full ${size.container} transition-transform hover:scale-110 hover:bg-pink-300 shadow petal-char-container`;
+      `absolute flex items-center justify-center ${colorCls} rounded-full ${size.container} transition-transform hover:scale-110 shadow petal-char-container`
+    wrap.title = soundLike ? '讀音跟中間的部件很像' : '有這個部件，但讀音不同';;
 
     const big = document.createElement('span');
     big.className = `${size.char} font-medium`;
@@ -3631,6 +3717,13 @@ function renderPetalView(item){
     petalContainer.innerHTML = '';
 
     const characters = item?.characters || [];
+
+    const legend = document.getElementById('petal-legend');
+    if(legend){
+      const cz = item?.component?.zhuyin || "";
+      const hasShapeOnly = characters.some(c => !isSoundLike(cz, c.zhuyin));
+      legend.classList.toggle('hidden', !hasShapeOnly);
+    }
     const n = characters.length;
     const L = computeLayout(n);
 
@@ -3722,8 +3815,11 @@ function renderPetalView(item){
       const x = Math.cos(a) * L.R;
       const y = Math.sin(a) * L.R;
 
-      const { link, container } = createPetalElement(c, L.size);
+      const { link, container } = createPetalElement(c, L.size, isSoundLike(compZy, c.zhuyin));
       container.style.transform = `translate(-50%,-50%) translate(${x}px,${y}px)`;
+      if(highlightChar && c.char === highlightChar){
+        container.classList.add('ring-4', 'ring-orange-400', 'ring-offset-2');
+      }
       container.style.top = '50%';
       container.style.left = '50%';
 
@@ -3741,6 +3837,32 @@ function renderPetalView(item){
       }
     });
   }
+  /* =========================
+     ⑥ 外部連結：?char=字 直接打開那個字的字族
+     例：.../chinese-character-blossom-finder/?char=想
+     ========================= */
+  (function openFromURL(){
+    const ch = (new URLSearchParams(location.search).get('char') || '').trim();
+    if(!ch) return;
+    // 1. 這個字本身就是花心 → 直接開那朵花
+    const asCenter = findComponentItemByChar(ch);
+    if(asCenter){ highlightChar = ""; handleComponentClick(asCenter); return; }
+    // 2. 這個字是花瓣 → 找出它屬於哪幾朵花
+    const parents = [...new Set(
+      searchCharacters(ch)
+        .filter(r => r.type === 'character' && r.char === ch)
+        .map(r => r.parent)
+    )];
+    if(parents.length === 1){
+      const item = findComponentItemByChar(parents[0]);
+      if(item){ highlightChar = ch; handleComponentClick(item); return; }
+    }
+    // 3. 屬於好幾朵花，或找不到 → 顯示搜尋結果讓使用者選
+    if(searchInput) searchInput.value = ch;
+    renderSearchResults(searchCharacters(ch).filter(r => r.char === ch));
+    if(parents.length > 1) urlChar = ch;
+  })();
+
   // resize 重排
   window.addEventListener('resize', () => {
     if(resultsPage && !resultsPage.classList.contains('page-hidden') && currentItem){
