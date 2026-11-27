@@ -170,30 +170,8 @@
         box-shadow: none !important;
         color: #000 !important;
       }
-      
-      .petal-char-container.shape-only {
-        border: 1px dashed #000 !important;
-      }
 
-      #petal-legend {
-        position: absolute !important;
-        bottom: 2.6cm;
-        left: 0;
-        width: 100%;
-        z-index: 20;
-        color: #000 !important;
-        font-size: 12pt !important;
-      }
-      #petal-legend.hidden { display: none !important; }
-      #petal-legend .legend-dot {
-        background-color: white !important;
-        border: 1px solid #000 !important;
-      }
-      #petal-legend .legend-dot.shape-only {
-        border-style: dashed !important;
-      }
-
-      .petal-char-container .zhuyin-col, 
+      .petal-char-container .zhuyin-col,
       .center-char-container .zhuyin-col {
         color: #000 !important;
       }
@@ -280,11 +258,6 @@
       <main class="bg-white rounded-lg shadow-lg p-6 min-h-[320px] flex items-center justify-center">
         <div id="petal-container" class="relative w-full flex justify-center items-center"></div>
       </main>
-
-      <div id="petal-legend" class="hidden mt-4 flex flex-wrap justify-center gap-x-6 gap-y-2 text-base text-gray-700">
-        <span class="flex items-center gap-2"><span class="legend-dot inline-block w-5 h-5 rounded-full bg-pink-200 border-2 border-pink-300"></span>讀音像</span>
-        <span class="flex items-center gap-2"><span class="legend-dot shape-only inline-block w-5 h-5 rounded-full bg-violet-100 border-2 border-dashed border-violet-400"></span>字形像（讀音不同）</span>
-      </div>
     </div>
 
 <footer class="text-center mt-8 text-[15px] text-gray-500 space-y-4">
@@ -593,8 +566,6 @@ document.addEventListener('DOMContentLoaded', () => {
       component: { char: "卯", zhuyin: "ㄇㄠˇ", radical: "卩" },
       characters: [
         { char: "柳", zhuyin: "ㄌㄧㄡˇ", radical: "木" },
-        { char: "留", zhuyin: "ㄌㄧㄡˊ", radical: "田" },
-        { char: "貿", zhuyin: "ㄇㄠˋ", radical: "貝" },
         { char: "鉚", zhuyin: "ㄇㄠˇ", radical: "金" },
         { char: "聊", zhuyin: "ㄌㄧㄠˊ", radical: "耳" }
       ]
@@ -604,7 +575,6 @@ document.addEventListener('DOMContentLoaded', () => {
       characters: [
         { char: "繩", zhuyin: "ㄕㄥˊ", radical: "糸" },
         { char: "蠅", zhuyin: "ㄧㄥˊ", radical: "虫" },
-        { char: "龜", zhuyin: "ㄍㄨㄟ", radical: "龜" },
         { char: "鼇", zhuyin: "ㄠˊ", radical: "黽" }
       ]
     },
@@ -652,7 +622,6 @@ document.addEventListener('DOMContentLoaded', () => {
   component: { char: "麻", zhuyin: "ㄇㄚˊ", radical: "麻" },
   characters: [
     { char: "嘛", zhuyin: "˙ㄇㄚ", radical: "口" },
-    { char: "痲", zhuyin: "ㄇㄚˊ", radical: "疒" },
     { char: "蔴", zhuyin: "ㄇㄚˊ", radical: "艸" },
     { char: "麼", zhuyin: "˙ㄇㄛ", radical: "幺" },
     { char: "魔", zhuyin: "ㄇㄛˊ", radical: "鬼" },
@@ -881,7 +850,6 @@ document.addEventListener('DOMContentLoaded', () => {
     ],
     "ㄉ":[{component:{char:"刀",zhuyin:"ㄉㄠ", radical:"刀"},characters:[
         {char:"叨",zhuyin:"ㄉㄠ", radical:"口"},
-        {char:"到",zhuyin:"ㄉㄠˋ", radical:"刀"},
         {char:"召",zhuyin:"ㄓㄠˋ", radical:"口"}
       ]},
     
@@ -892,7 +860,6 @@ document.addEventListener('DOMContentLoaded', () => {
         { char: "戰", zhuyin: "ㄓㄢˋ", radical: "戈" },
         { char: "禪", zhuyin: "ㄔㄢˊ", radical: "示" },
         { char: "蟬", zhuyin: "ㄔㄢˊ", radical: "虫" },
-        { char: "簡單", zhuyin: "ㄉㄢ", radical: "竹" }, 
         { char: "嬋", zhuyin: "ㄔㄢˊ", radical: "女" },
         { char: "簞", zhuyin: "ㄉㄢ", radical: "竹" }
       ]
@@ -914,8 +881,6 @@ document.addEventListener('DOMContentLoaded', () => {
       component: { char: "旦", zhuyin: "ㄉㄢˋ", radical: "日" },
       characters: [
         { char: "但", zhuyin: "ㄉㄢˋ", radical: "人" },
-        { char: "担", zhuyin: "ㄉㄢ", radical: "手" },
-        { char: "胆", zhuyin: "ㄉㄢˇ", radical: "肉" },
         { char: "坦", zhuyin: "ㄊㄢˇ", radical: "土" },
         { char: "袒", zhuyin: "ㄊㄢˇ", radical: "衣" },
         { char: "查", zhuyin: "ㄔㄚˊ", radical: "木" }
@@ -1105,16 +1070,6 @@ document.addEventListener('DOMContentLoaded', () => {
         {char:"盈",zhuyin:"ㄧㄥˊ", radical:"皿"},
         {char:"孕",zhuyin:"ㄩㄣˋ", radical:"子"}
       ]},
-      {
-      component: { char: "辛", zhuyin: "ㄒㄧㄣ", radical: "辛" },
-      characters: [
-        { char: "鋅", zhuyin: "ㄒㄧㄣ", radical: "金" },
-        { char: "宰", zhuyin: "ㄗㄞˇ", radical: "宀" },
-        { char: "梓", zhuyin: "ㄗˇ", radical: "木" },
-        { char: "騂", zhuyin: "ㄒㄧㄥ", radical: "馬" },
-        { char: "莘", zhuyin: "ㄕㄣ", radical: "艸" }
-      ]
-    },
       {component:{char:"內",zhuyin:"ㄋㄟˋ", radical:"入"},characters:[
         {char:"納",zhuyin:"ㄋㄚˋ", radical:"糸"},
         {char:"吶",zhuyin:"ㄋㄚˋ", radical:"口"},
@@ -1183,6 +1138,14 @@ document.addEventListener('DOMContentLoaded', () => {
         { char: "靂", zhuyin: "ㄌㄧˋ", radical: "雨" }
       ]
     },
+{
+  component: { char: "歷", zhuyin: "ㄌㄧˋ", radical: "止" },
+  characters: [
+    { char: "瀝", zhuyin: "ㄌㄧˋ", radical: "水" },
+    { char: "靂", zhuyin: "ㄌㄧˋ", radical: "雨" },
+    { char: "櫪", zhuyin: "ㄌㄧˋ", radical: "木" }
+  ]
+},
 {
       component: { char: "里", zhuyin: "ㄌㄧˇ", radical: "里" },
       characters: [
@@ -1296,7 +1259,6 @@ document.addEventListener('DOMContentLoaded', () => {
       characters: [
         { char: "竿", zhuyin: "ㄍㄢ", radical: "竹" },
         { char: "肝", zhuyin: "ㄍㄢ", radical: "肉" },
-        { char: "趕", zhuyin: "ㄍㄢˇ", radical: "走" },
         { char: "汗", zhuyin: "ㄏㄢˋ", radical: "水" },
         { char: "旱", zhuyin: "ㄏㄢˋ", radical: "日" },
         { char: "刊", zhuyin: "ㄎㄢ", radical: "刀" }
@@ -1418,7 +1380,7 @@ document.addEventListener('DOMContentLoaded', () => {
   ]
 },
          {
-      component: { char: "冓", zhuyin: "ㄍㄡòu", radical: "冂" },
+      component: { char: "冓", zhuyin: "ㄍㄡˋ", radical: "冂" },
       characters: [
         { char: "溝", zhuyin: "ㄍㄡ", radical: "水" },
         { char: "構", zhuyin: "ㄍㄡˋ", radical: "木" },
@@ -1690,14 +1652,22 @@ document.addEventListener('DOMContentLoaded', () => {
          {
       component: { char: "几", zhuyin: "ㄐㄧ", radical: "几" },
       characters: [
-        { char: "機", zhuyin: "ㄐㄧ", radical: "木" },
         { char: "肌", zhuyin: "ㄐㄧ", radical: "肉" },
         { char: "飢", zhuyin: "ㄐㄧ", radical: "食" },
-        { char: "譏", zhuyin: "ㄐㄧ", radical: "言" },
-        { char: "磯", zhuyin: "ㄐㄧ", radical: "石" },
         { char: "朵", zhuyin: "ㄉㄨㄛˇ", radical: "木" }
       ]
     },
+{
+  component: { char: "幾", zhuyin: "ㄐㄧˇ", radical: "幺" },
+  characters: [
+    { char: "機", zhuyin: "ㄐㄧ", radical: "木" },
+    { char: "譏", zhuyin: "ㄐㄧ", radical: "言" },
+    { char: "磯", zhuyin: "ㄐㄧ", radical: "石" },
+    { char: "饑", zhuyin: "ㄐㄧ", radical: "食" },
+    { char: "嘰", zhuyin: "ㄐㄧ", radical: "口" },
+    { char: "璣", zhuyin: "ㄐㄧ", radical: "玉" }
+  ]
+},
 {
   component: { char: "夾", zhuyin: "ㄐㄧㄚ", radical: "大" },
   characters: [
@@ -1709,15 +1679,6 @@ document.addEventListener('DOMContentLoaded', () => {
     { char: "挾", zhuyin: "ㄒㄧㄝˊ", radical: "手" }
   ]
 },
-         {
-      component: { char: "前", zhuyin: "ㄑㄧㄢˊ", radical: "刀" },
-      characters: [
-        { char: "箭", zhuyin: "ㄐㄧㄢˋ", radical: "竹" },
-        { char: "煎", zhuyin: "ㄐㄧㄢ", radical: "火" },
-        { char: "翦", zhuyin: "ㄐㄧㄢˇ", radical: "羽" },
-        { char: "剪", zhuyin: "ㄐㄧㄢˇ", radical: "刀" }
-      ]
-    },
 {
   component: { char: "見", zhuyin: "ㄐㄧㄢˋ", radical: "見" },
   characters: [
@@ -1788,7 +1749,6 @@ document.addEventListener('DOMContentLoaded', () => {
         { char: "節", zhuyin: "ㄐㄧㄝˊ", radical: "竹" },
         { char: "唧", zhuyin: "ㄐㄧ", radical: "口" },
         { char: "鯽", zhuyin: "ㄐㄧˋ", radical: "魚" },
-        { char: "卿", zhuyin: "ㄑㄧㄥ", radical: "卩" },
         { char: "櫛", zhuyin: "ㄐㄧㄝˊ", radical: "木" }
       ]
     },
@@ -1831,7 +1791,6 @@ document.addEventListener('DOMContentLoaded', () => {
     { char: "耕", zhuyin: "ㄍㄥ", radical: "耒" },
     { char: "阱", zhuyin: "ㄐㄧㄥˇ", radical: "阜" },
     { char: "畊", zhuyin: "ㄍㄥ", radical: "田" },
-    { char: "進", zhuyin: "ㄐㄧㄣˋ", radical: "辵" }
   ]
 },
 {
@@ -1853,7 +1812,16 @@ document.addEventListener('DOMContentLoaded', () => {
 }
 
     ],
-    "ㄑ":[{component:{char:"欠",zhuyin:"ㄑㄧㄢˋ", radical:"欠"},characters:[
+    "ㄑ":[{
+      component: { char: "前", zhuyin: "ㄑㄧㄢˊ", radical: "刀" },
+      characters: [
+        { char: "箭", zhuyin: "ㄐㄧㄢˋ", radical: "竹" },
+        { char: "煎", zhuyin: "ㄐㄧㄢ", radical: "火" },
+        { char: "翦", zhuyin: "ㄐㄧㄢˇ", radical: "羽" },
+        { char: "剪", zhuyin: "ㄐㄧㄢˇ", radical: "刀" }
+      ]
+    },
+    {component:{char:"欠",zhuyin:"ㄑㄧㄢˋ", radical:"欠"},characters:[
         {char:"芡",zhuyin:"ㄑㄧㄢˋ", radical:"艸"},
         {char:"嵌",zhuyin:"ㄑㄧㄢ", radical:"山"},
         {char:"砍",zhuyin:"ㄎㄢˇ", radical:"石"},
@@ -1971,7 +1939,17 @@ document.addEventListener('DOMContentLoaded', () => {
         {char:"猜",zhuyin:"ㄘㄞ", radical:"犬"}
       ]}
     ],
-    "ㄒ":[{component:{char:"夕",zhuyin:"ㄒㄧ", radical:"夕"},characters:[
+    "ㄒ":[{
+      component: { char: "辛", zhuyin: "ㄒㄧㄣ", radical: "辛" },
+      characters: [
+        { char: "鋅", zhuyin: "ㄒㄧㄣ", radical: "金" },
+        { char: "宰", zhuyin: "ㄗㄞˇ", radical: "宀" },
+        { char: "梓", zhuyin: "ㄗˇ", radical: "木" },
+        { char: "騂", zhuyin: "ㄒㄧㄥ", radical: "馬" },
+        { char: "莘", zhuyin: "ㄕㄣ", radical: "艸" }
+      ]
+    },
+    {component:{char:"夕",zhuyin:"ㄒㄧ", radical:"夕"},characters:[
         {char:"汐",zhuyin:"ㄒㄧ", radical:"水"},
         {char:"矽",zhuyin:"ㄒㄧˋ", radical:"石"}
       ]},
@@ -2025,8 +2003,6 @@ document.addEventListener('DOMContentLoaded', () => {
       {
   component: { char: "享", zhuyin: "ㄒㄧㄤˇ", radical: "亠" },
   characters: [
-    { char: "烹", zhuyin: "ㄆㄥ", radical: "火" },
-    { char: "亨", zhuyin: "ㄏㄥ", radical: "亠" },
     { char: "郭", zhuyin: "ㄍㄨㄛ", radical: "邑" },
     { char: "廓", zhuyin: "ㄎㄨㄛˋ", radical: "广" },
     { char: "敦", zhuyin: "ㄉㄨㄣ", radical: "攴" },
@@ -2037,9 +2013,7 @@ document.addEventListener('DOMContentLoaded', () => {
 {
   component: { char: "秀", zhuyin: "ㄒㄧㄡˋ", radical: "禾" },
   characters: [
-    { char: "銹", zhuyin: "ㄒㄧㄡˋ", radical: "金" },
     { char: "琇", zhuyin: "ㄒㄧㄡˋ", radical: "玉" },
-    { char: "綉", zhuyin: "ㄒㄧㄡˋ", radical: "糸" },
     { char: "誘", zhuyin: "ㄧㄡˋ", radical: "言" },
     { char: "莠", zhuyin: "ㄧㄡˇ", radical: "艸" },
     { char: "透", zhuyin: "ㄊㄡˋ", radical: "辵" }
@@ -2053,7 +2027,6 @@ document.addEventListener('DOMContentLoaded', () => {
         { char: "借", zhuyin: "ㄐㄧㄝˋ", radical: "人" },
         { char: "措", zhuyin: "ㄘㄨㄛˋ", radical: "手" },
         { char: "醋", zhuyin: "ㄘㄨˋ", radical: "酉" },
-        { char: "腊", zhuyin: "ㄌㄚˋ", radical: "肉" }
       ]
     },
     {
@@ -2199,8 +2172,6 @@ document.addEventListener('DOMContentLoaded', () => {
         { char: "掃", zhuyin: "ㄙㄠˇ", radical: "手" },
         { char: "婦", zhuyin: "ㄈㄨˋ", radical: "女" },
         { char: "歸", zhuyin: "ㄍㄨㄟ", radical: "止" },
-        { char: "浸", zhuyin: "ㄐㄧㄣˋ", radical: "水" },
-        { char: "侵", zhuyin: "ㄑㄧㄣ", radical: "人" }
       ]
     },
 {
@@ -2255,7 +2226,9 @@ document.addEventListener('DOMContentLoaded', () => {
         {char:"張",zhuyin:"ㄓㄤ", radical:"弓"},
         {char:"漲",zhuyin:"ㄓㄤˇ", radical:"水"},
         {char:"帳",zhuyin:"ㄓㄤˋ", radical:"巾"},
-        {char:"賬",zhuyin:"ㄓㄤˋ", radical:"貝"}
+        {char:"賬",zhuyin:"ㄓㄤˋ", radical:"貝"},
+        {char:"脹",zhuyin:"ㄓㄤˋ", radical:"肉"},
+        {char:"悵",zhuyin:"ㄔㄤˋ", radical:"心"}
       ]},
          {
   component: { char: "至", zhuyin: "ㄓˋ", radical: "至" },
@@ -2371,7 +2344,6 @@ characters: [{ char: "啜", zhuyin: "ㄔㄨㄛˋ", radical: "口" },
     { char: "啄", zhuyin: "ㄓㄨㄛˊ", radical: "口" },
     { char: "琢", zhuyin: "ㄓㄨㄛˊ", radical: "玉" },
     { char: "涿", zhuyin: "ㄓㄨㄛˊ", radical: "水" },
-    { char: "䐁", zhuyin: "ㄓㄨㄛˊ", radical: "肉" }
   ]
 },
       {component:{char:"巛",zhuyin:"ㄔㄨㄢ", radical:"巛"},characters:[
@@ -2560,8 +2532,6 @@ characters: [{ char: "啜", zhuyin: "ㄔㄨㄛˋ", radical: "口" },
       characters: [
         { char: "苒", zhuyin: "ㄖㄢˇ", radical: "艸" },
         { char: "那", zhuyin: "ㄋㄚˋ", radical: "邑" },
-        { char: "哪", zhuyin: "ㄋㄚˇ", radical: "口" },
-        { char: "挪", zhuyin: "ㄋㄨㄛˊ", radical: "手" }
       ]
     },
 {
@@ -2623,7 +2593,6 @@ characters: [{ char: "啜", zhuyin: "ㄔㄨㄛˋ", radical: "口" },
   component: { char: "宗", zhuyin: "ㄗㄨㄥ", radical: "宀" },
   characters: [
     { char: "綜", zhuyin: "ㄗㄨㄥˋ", radical: "糸" },
-    { char: "踪", zhuyin: "ㄗㄨㄥ", radical: "足" },
     { char: "崇", zhuyin: "ㄔㄨㄥˊ", radical: "山" },
     { char: "鬃", zhuyin: "ㄗㄨㄥ", radical: "髟" },
     { char: "棕", zhuyin: "ㄗㄨㄥ", radical: "木" }
@@ -2645,7 +2614,6 @@ characters: [{ char: "啜", zhuyin: "ㄔㄨㄛˋ", radical: "口" },
       characters: [
         { char: "刺", zhuyin: "ㄘˋ", radical: "刀" },
         { char: "策", zhuyin: "ㄘㄜˋ", radical: "竹" },
-        { char: "責", zhuyin: "ㄗㄜˊ", radical: "貝" },
         { char: "棗", zhuyin: "ㄗㄠˇ", radical: "木" },
         { char: "棘", zhuyin: "ㄐㄧˊ", radical: "木" }
       ]
@@ -2720,8 +2688,6 @@ characters:[
     { char: "燧", zhuyin: "ㄙㄨㄟˋ", radical: "火" },
   { char: "隧", zhuyin: "ㄙㄨㄟˋ", radical: "阜" },
     { char: "邃", zhuyin: "ㄙㄨㄟˋ", radical: "穴" },
-    { char: "隊", zhuyin: "ㄉㄨㄟˋ", radical: "阜" },
-    { char: "墜", zhuyin: "ㄓㄨㄟˋ", radical: "土" }
   ]
 },
 {
@@ -2800,7 +2766,6 @@ characters:[
         { char: "倪", zhuyin: "ㄋㄧˊ", radical: "人" },
         { char: "霓", zhuyin: "ㄋㄧˊ", radical: "雨" },
         { char: "猊", zhuyin: "ㄋㄧˊ", radical: "犬" },
-        { char: "貌", zhuyin: "ㄇㄠˋ", radical: "豸" }
       ]
     },
 
@@ -2823,7 +2788,6 @@ characters:[
     { char: "魷", zhuyin: "ㄧㄡˊ", radical: "魚" },
     { char: "疣", zhuyin: "ㄧㄡˊ", radical: "疒" },
     { char: "就", zhuyin: "ㄐㄧㄡˋ", radical: "尢" },
-    { char: "拋", zhuyin: "ㄆㄠ", radical: "手" }
   ]
 },
          {
@@ -3004,12 +2968,7 @@ characters:[
   component: { char: "五", zhuyin: "ㄨˇ", radical: "二" },
   characters: [
     { char: "吾", zhuyin: "ㄨˊ", radical: "口" },
-    { char: "晤", zhuyin: "ㄨˋ", radical: "日" },
-    { char: "唔", zhuyin: "ㄨˊ", radical: "口" },
     { char: "伍", zhuyin: "ㄨˇ", radical: "人" },
-    { char: "悟", zhuyin: "ㄨˋ", radical: "心" },
-    { char: "捂", zhuyin: "ㄨˇ", radical: "手" },
-    { char: "梧", zhuyin: "ㄨˊ", radical: "木" }
   ]
 },
          { // 玫的右邊
@@ -3067,6 +3026,8 @@ characters:[
         { char: "悟", zhuyin: "ㄨˋ", radical: "心" },
         { char: "梧", zhuyin: "ㄨˊ", radical: "木" },
         { char: "晤", zhuyin: "ㄨˋ", radical: "日" },
+        { char: "唔", zhuyin: "ㄨˊ", radical: "口" },
+        { char: "捂", zhuyin: "ㄨˇ", radical: "手" },
         { char: "衙", zhuyin: "ㄧㄚˊ", radical: "行" },
         { char: "齬", zhuyin: "ㄩˇ", radical: "齒" }
       ]
@@ -3246,21 +3207,6 @@ characters:[
       ]}
     ]
   };
-
-  /* =========================
-     ①-b 讀音是否相近：聲母或韻母相同（不看聲調）
-     ========================= */
-  const ZY_INITIALS = "ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐㄑㄒㄓㄔㄕㄖㄗㄘㄙ";
-  function splitZhuyin(zy){
-    const z = (zy || "").replace(/[ˊˇˋ˙\s]/g, "");
-    const ini = ZY_INITIALS.includes(z[0]) ? z[0] : "";
-    return { ini, fin: z.slice(ini.length) };
-  }
-  function isSoundLike(compZy, charZy){
-    const a = splitZhuyin(compZy), b = splitZhuyin(charZy);
-    if(!a.ini && !a.fin) return true;            // 沒有注音資料時不標示
-    return (a.ini !== "" && a.ini === b.ini) || a.fin === b.fin;
-  }
 
   /* =========================
      ② 部首正字化（偏旁→正字）
@@ -3638,19 +3584,15 @@ const isMobile = W < 500 && !isNarrow;
     }).join('');
   }
 
-  function createPetalElement(charObj, size, soundLike = true){
+  function createPetalElement(charObj, size){
     const link = document.createElement('a');
     link.href = `https://dict.concised.moe.edu.tw/search.jsp?word=${encodeURIComponent(charObj.char)}`;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
 
     const wrap = document.createElement('div');
-    const colorCls = soundLike
-      ? 'bg-pink-200 border-2 border-pink-300 hover:bg-pink-300'
-      : 'bg-violet-100 border-2 border-dashed border-violet-400 hover:bg-violet-200 shape-only';
     wrap.className =
-      `absolute flex items-center justify-center ${colorCls} rounded-full ${size.container} transition-transform hover:scale-110 shadow petal-char-container`
-    wrap.title = soundLike ? '讀音跟中間的部件很像' : '有這個部件，但讀音不同';;
+      `absolute flex items-center justify-center bg-pink-200 border-2 border-pink-300 rounded-full ${size.container} transition-transform hover:scale-110 hover:bg-pink-300 shadow petal-char-container`;
 
     const big = document.createElement('span');
     big.className = `${size.char} font-medium`;
@@ -3717,13 +3659,6 @@ function renderPetalView(item){
     petalContainer.innerHTML = '';
 
     const characters = item?.characters || [];
-
-    const legend = document.getElementById('petal-legend');
-    if(legend){
-      const cz = item?.component?.zhuyin || "";
-      const hasShapeOnly = characters.some(c => !isSoundLike(cz, c.zhuyin));
-      legend.classList.toggle('hidden', !hasShapeOnly);
-    }
     const n = characters.length;
     const L = computeLayout(n);
 
@@ -3815,7 +3750,7 @@ function renderPetalView(item){
       const x = Math.cos(a) * L.R;
       const y = Math.sin(a) * L.R;
 
-      const { link, container } = createPetalElement(c, L.size, isSoundLike(compZy, c.zhuyin));
+      const { link, container } = createPetalElement(c, L.size);
       container.style.transform = `translate(-50%,-50%) translate(${x}px,${y}px)`;
       if(highlightChar && c.char === highlightChar){
         container.classList.add('ring-4', 'ring-orange-400', 'ring-offset-2');
